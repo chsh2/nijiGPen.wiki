@@ -1,11 +1,23 @@
 # General Instruction
-Python dependencies are required for most functions of NijiGPen. To install them, the most straightforward way is the dependency manager in the add-on setting of the Preferences panel.
+Python dependencies are required for most functions of NijiGPen. The following table shows the add-on operators which require packages:
 
-![image](https://user-images.githubusercontent.com/110356534/208268050-2d9769c4-ef59-4597-942a-9c9aa85680da.png)
+| Operator | Pyclipper | triangle | SciPy & SkImage |
+| -------- | --------  | -------- | ---------       |
+| Polygon Boolean | <ul><li>- [x] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> |
+| Polygon Offset  | <ul><li>- [x] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> |
+| Line Fit        | <ul><li>- [ ] </li></ul> | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul> |
+| Mesh Generation | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul> | <ul><li>- [ ] </li></ul> |
+| Image Import    | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [x] </li></ul> |
+
+To install Python packages, the most straightforward way is the dependency manager in the add-on setting of the Preferences panel.
+
+<img src="https://user-images.githubusercontent.com/110356534/208268050-2d9769c4-ef59-4597-942a-9c9aa85680da.png" width=50% height=50%>
 
 Click "Refresh" to check if packages are installed, and click "Install" button for those missing (Internet connection is required).
 
 If the dependencies cannot be installed, there might be multiple reasons. Unfortunately, the add-on is not capable of solving all problems automatically. Please refer to the following sections for possible solutions.
+
+<br>
 
 # System & Blender Version Requirements
 Depending on your operating system and the way Blender is installed, additional steps may be required.
@@ -16,10 +28,9 @@ Depending on your operating system and the way Blender is installed, additional 
     - If earlier you attempted to install dependencies without administrator permission and failed, it is recommended to remove all dependencies first (also as administrator) and then install them again.
 
 ## Mac
-TODO
+- Due to the lack of test equipment, the system requirements of devices with Apple silicon are still **NOT** clear. A [discussion thread](https://github.com/chsh2/nijiGPen/discussions/18) is created for related issues.
 
-## Linux
-TODO
+<br>
 
 # Installation Logs
 During the installation process, only limited information can be shown in the Blender's main window. However, you can find more information in the Blender console or terminal, which may indicate the issues happening during the installation. For example:
@@ -37,6 +48,8 @@ The installation log is available only when Blender is started from a terminal. 
 ## Linux
 Please refer to [https://docs.blender.org/manual/en/latest/advanced/command_line/launch/linux.html](https://docs.blender.org/manual/en/latest/advanced/command_line/launch/linux.html).
 
+<br>
+
 # Manual Installation
 Alternatively, the dependencies can be installed by typing commands manually.
 
@@ -44,8 +57,8 @@ Alternatively, the dependencies can be installed by typing commands manually.
 
 Open either Command Prompt or PowerShell to type commands. Run them as administrator when necessary.
 
-![image](https://user-images.githubusercontent.com/110356534/208268511-80420a5b-2d65-4521-8d57-aec2fe8a570c.png)
-![image](https://user-images.githubusercontent.com/110356534/208268535-dcf2a196-1e8a-4ae2-8936-0609bab40ee8.png)
+<img src="https://user-images.githubusercontent.com/110356534/208268511-80420a5b-2d65-4521-8d57-aec2fe8a570c.png" height=240px>
+<img src="https://user-images.githubusercontent.com/110356534/208268535-dcf2a196-1e8a-4ae2-8936-0609bab40ee8.png" height=240px>
 
 1. Enter the Python folder of Blender. The directory looks like `(Your Blender Installation Directory)\3.x\python\bin`. For example, if you installed Blender 3.3 in the default folder, then use the following command: `cd "C:\Program Files\Blender Foundation\Blender 3.3\3.3\python\bin"`.
 2. Enable the `pip` module of Python: `.\python.exe -m ensurepip --upgrade`
@@ -53,7 +66,18 @@ Open either Command Prompt or PowerShell to type commands. Run them as administr
 
 
 ## Mac
-TODO
+Open Terminal and find the Blender directory as follows (using Blender 3.3 as an example):
+```
+cd /Applications/Blender.app/Contents/Resources/3.3/python/bin/
+./python3.10 -m ensurepip
+./python3.10 -m pip install pyclipper triangle scikit-image
+```
 
-## Linux
-TODO
+## Additional Tips for `pip`
+If encountering problems during the `pip` package installation, you can try to use the following arguments: `--no-cache-dir`, `--force-reinstall` and `--only-binary`.
+
+For example, the command to install `triangle` can be: 
+
+```
+./python3.10 -m pip install --no-cache-dir --force-reinstall --only-binary=triangle triangle
+```
