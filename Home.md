@@ -6,4 +6,4 @@ Current available topics:
 
 [**Scene Setup**](https://github.com/chsh2/nijiGPen/wiki/Scene-Setup). This page provides with some tips on how to adjust the scene settings for the best approach to creating 2D artwork with the aid from 3D features.
 
-**Known Issues**. This page lists some current limitations of this add-on and Blender itself, as well as some suggestions on how to avoid being affected by them.
+[**Known Issues**](https://github.com/chsh2/nijiGPen/wiki/Known-Issues). This page lists some current limitations of this add-on and Blender itself, as well as some suggestions on how to avoid being affected by them.
