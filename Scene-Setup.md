@@ -8,7 +8,7 @@ The default 2D Animation scene does not have any light sources. So we have to ad
 
 In addition, please change the Viewport Shading to Render Preview mode and make sure that the scene lights are enabled.
 
-<img src="https://user-images.githubusercontent.com/110356534/229023441-a9a2ed66-4a5c-486d-b9d5-ca606de4bbf5.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/110356534/229023441-a9a2ed66-4a5c-486d-b9d5-ca606de4bbf5.png" width=75% height=75%>
 
 If you do not want to set light sources, you can try the MatCap materials when generating meshes, which have the lighting information baked in and do not need scene lights.
 
@@ -21,7 +21,7 @@ The environment background colors for 2D and 3D objects are not the same. In the
 - the lighting of 3D objects is determined by Surface and Volume tabs, but
 - the lighting of Grease Pencil is determined by the Viewport Display tab.
 
-<img src="https://user-images.githubusercontent.com/110356534/229023616-c2b1ee0a-0564-458d-adbf-129dddf8bfed.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/110356534/229023616-c2b1ee0a-0564-458d-adbf-129dddf8bfed.png" width=75% height=75%>
 
 Please make sure that these two color values are the same if you want to make the lighting more consistent across all objects.
 
@@ -33,7 +33,7 @@ You may notice that the color displayed in the viewport is slightly different fr
 
 This happens because the default background color is not actually white, although it looks very similar. The exact color is #F9F9F9.
 
-<img src="https://user-images.githubusercontent.com/110356534/229023721-e32a07bf-06b0-4eaa-8d7b-6a34f8bd3f36.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/110356534/229023721-e32a07bf-06b0-4eaa-8d7b-6a34f8bd3f36.png" width=75% height=75%>
 
 To keep the color as it is, you can either set the viewport background color to pure white or uncheck the "Use Lights" option of the Grease layer.
 
@@ -46,5 +46,5 @@ There are two options determining whether Grease Pencil will be rendered above a
 - In the [Scene]>[ViewLayer] panel, when Z pass is disabled (as by default), Grease Pencil objects will be rendered above all 3D objects. (But in the preview, it appears at the correct location.)
 - In the [Object] properties panel, when "In Front" is checked in the Viewport Display tab, this Grease Pencil object is both rendered and previewed at the top.
 
-<img src="https://user-images.githubusercontent.com/110356534/229023902-cf3b8855-5be9-4c6f-b06d-66b237253cad.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/110356534/229023902-cf3b8855-5be9-4c6f-b06d-66b237253cad.png" width=75% height=75%>
 
