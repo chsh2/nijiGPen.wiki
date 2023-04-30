@@ -35,6 +35,23 @@ There are a number of limitations in different aspects. Some of them are unfinis
 
 - After some operators, including Boolean, Offset, and Line Cleanup, the weights of vertex groups are not preserved. If you need them for modifiers or rigging, it is recommended to assign weights after using this add-on.
 
+---
+
+### Adobe File Format Compatibility
+
+- Despite their popularity, Adobe file formats such as ABR and PSD are not designed for interchange. In addition, these formats are mostly used for raster painting and may work differently than Grease Pencil. As a result, only a limited subset of features is supported. 
+
+- For PSD rendering, the following restrictions apply:
+
+  - Layer masks are not supported, because Photoshop has different mechanisms for representing masks.
+  - Z-ordering in 3D space may not be preserved in the rendered image.
+  - Compression algorithms are not implemented yet. Rendered file size may be large.
+  - Frame animations have not been supported yet.
+
+- For ABR brush import, the following restrictions apply:
+
+  - Only image textures can be extracted from the brush file. Other information like brush parameters cannot be parsed.
+  - It may take a long time to parse high resolution (e.g. 2500px) brushes due to the uncompression process.
 
 ***
 
