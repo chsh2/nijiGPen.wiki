@@ -5,12 +5,16 @@ Python dependencies are required for most functions of NijiGPen. The following t
 | -------- | --------  | -------- | ---------       |
 | Polygon Boolean | <ul><li>- [x] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> |
 | Polygon Offset  | <ul><li>- [x] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> |
-| Line Fit        | <ul><li>- [ ] </li></ul> | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul> |
-| Mesh Generation | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul> | <ul><li>- [ ] </li></ul> |
+| Line Fit        | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [x] </li></ul> |
+| Mesh Generation | <ul><li>- [x] </li></ul> | <ul><li>- [x] (*) </li></ul> | <ul><li>- [ ] </li></ul> |
 | Line Art Import | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [x] </li></ul> |
 | Color Image Import | <ul><li>- [x] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [x] </li></ul> |
 
-No packages are required for the GIMP/Adobe format support (brush import, PSD rendering and palette paste).
+\* Without `triangle`, some options of the "Delaunay Triangulation" mesh style will be invalid. The "Grid" mesh style is not affected.
+
+** No packages are required for the GIMP/Adobe format support (brush import, PSD rendering and palette paste).
+
+---
 
 To install Python packages, the most straightforward way is the dependency manager in the add-on setting of the Preferences panel.
 
