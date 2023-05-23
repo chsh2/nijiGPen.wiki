@@ -6,6 +6,7 @@ Python dependencies are required for most functions of NijiGPen. The following t
 | Polygon Boolean | <ul><li>- [x] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> |
 | Polygon Offset  | <ul><li>- [x] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> |
 | Line Fit        | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [x] </li></ul> |
+| Smart Fill      | <ul><li>- [x] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [x] </li></ul> |
 | Mesh Generation | <ul><li>- [x] </li></ul> | <ul><li>- [x] (*) </li></ul> | <ul><li>- [ ] </li></ul> |
 | Line Art Import | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [x] </li></ul> |
 | Color Image Import | <ul><li>- [x] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [x] </li></ul> |
