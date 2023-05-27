@@ -36,7 +36,8 @@ Depending on your operating system and the way Blender is installed, additional 
     - If earlier you attempted to install dependencies without administrator permission and failed, it is recommended to remove all dependencies first (also as administrator) and then install them again.
 
 ## Mac
-- Due to the lack of test equipment, the system requirements of devices with Apple silicon are still **NOT** clear. A [discussion thread](https://github.com/chsh2/nijiGPen/discussions/18) is created for related issues.
+- Devices with Apple silicon (M1/M2) do not have the `triangle` package available. The other two packages can still be installed.
+- Due to the lack of test equipment, the system requirements of devices with Apple silicon are still not totally clear. A [discussion thread](https://github.com/chsh2/nijiGPen/discussions/18) is created for related issues.
 
 <br>
 
