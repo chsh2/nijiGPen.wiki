@@ -11,7 +11,7 @@ Python dependencies are required for most functions of NijiGPen. The following t
 | Line Art Import | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [x] </li></ul> |
 | Color Image Import | <ul><li>- [x] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [x] </li></ul> |
 
-\* Without `triangle`, some options of the "Delaunay Triangulation" mesh style will be invalid. The "Grid" mesh style is not affected.
+\* Without `triangle`, this operator can still work. However, the mesh quality of "Delaunay Triangulation" style may be lower. The "Grid" mesh style is not affected.
 
 ** No packages are required for the GIMP/Adobe format support (brush import, PSD rendering and palette paste).
 
