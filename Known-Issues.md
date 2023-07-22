@@ -2,13 +2,6 @@ There are a number of limitations in different aspects. Some of them are unfinis
 
 ---
 
-### 2D Working Plane
-
-- Most of operators assume that the user is painting in a 2D plane. If the painting is in 3D, the depth information may not be preserved after an add-on operation.
-- Currently, only the X-Y, X-Z or Y-Z plane can be selected as the working plane. To use operators in other planes, it is recommended to rotate the Grease Pencil object (without applying the rotation).
-
----
-
 ### Shape of a Stroke
 
 - Please avoid using self-overlapping strokes. Unlike common vector formats such as SVG, Blender does not define a [fill rule](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/fill-rule) and the rendering of the overlapping parts cannot be guaranteed.
