@@ -1,3 +1,11 @@
+### 08/22/2023: 
+### As of version 0.7.0, the add-on documentation is hosted separately. Please visit [the new site](https://chsh2.github.io/nijigp/) for the manual and the latest information. This wiki page may no longer be maintained and may eventually be deprecated.
+
+***
+The following is the previous Wiki content (up to v0.6.0):
+
+***
+
 Welcome to the Wiki page. Although a comprehensive documentation is not yet available, you may find some information here that addresses some common issues.
 
 Current available topics:
